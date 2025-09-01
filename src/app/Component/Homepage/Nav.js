@@ -16,7 +16,7 @@ export default function Nav() {
                             alt="Flowbite Logo"
                         />
                         <span className="self-center text-2xl font-semibold whitespace-nowrap text-white">
-                            sdfsadf
+                            task 
                         </span>
                     </a>
 
@@ -53,8 +53,7 @@ export default function Nav() {
                                 <a
                                     href="#"
                                     className="block py-2 px-3 text-white rounded-sm md:p-0 hover:text-blue-700 ml-10"
-                                    aria-current="page"
-                                >
+                                    aria-current="page" >
                                     Home
                                 </a>
                             </li>
